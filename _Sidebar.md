@@ -11,7 +11,7 @@ produk :+1: :
 
 * [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-%7C-partisi-kaca-frameless-%7C-partisi-kusen-aluminium)
 
-* pintu
+* [pintu](https://github.com/kacatemperedlaminated/daftar-harga/wiki/pintu-kaca-%7C-pintu-aluminium-%7C-pintu-lipat-%7C-pintu-geser-%7C-pintu-swing)
 
 * shower screen
 

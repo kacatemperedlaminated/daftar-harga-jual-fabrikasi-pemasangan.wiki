@@ -4,7 +4,7 @@ aplikasi teknik konstruksi interior & eksterior cover decoration
 
 produk :+1: :
 
-* partisi
+* [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-%7C-partisi-kaca-frameless-%7C-partisi-kusen-aluminium)
 
 * pintu
 

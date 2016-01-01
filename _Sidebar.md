@@ -24,7 +24,7 @@ produk :+1: :
 
 * railing
 
-* kanopi
+* [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kanopi-kaca-%7C-kanopi-atap-polycarbonate)
 
 ***
 

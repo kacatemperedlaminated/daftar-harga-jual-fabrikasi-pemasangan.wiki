@@ -22,7 +22,7 @@ produk :+1: :
 
 * [shower screen](https://github.com/kacatemperedlaminated/daftar-harga/wiki/shower-screen-%7C-cubicale-toilet)
 
-* railing
+* [railing](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon)
 
 * [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kanopi-kaca-%7C-kanopi-atap-polycarbonate)
 

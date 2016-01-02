@@ -16,19 +16,19 @@ Email: info@gee1decoration.com
 
 produk :+1: :
 
-* [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-%7C-partisi-kaca-frameless-%7C-partisi-kusen-aluminium)
+* [partisi](https://github.com/kacatemperedlaminated/daftar-harga/issues/1)
 
-* [pintu](https://github.com/kacatemperedlaminated/daftar-harga/wiki/pintu-kaca-%7C-pintu-aluminium-%7C-pintu-lipat-%7C-pintu-geser-%7C-pintu-swing)
+* [pintu](https://github.com/kacatemperedlaminated/daftar-harga/issues/2)
 
-* [jendela](https://github.com/kacatemperedlaminated/daftar-harga/wiki/jendela-casement-%7C-jendela-sliding)
+* [jendela](https://github.com/kacatemperedlaminated/daftar-harga/issues/7)
 
-* [shower screen](https://github.com/kacatemperedlaminated/daftar-harga/wiki/shower-screen-%7C-cubicale-toilet)
+* [dinding sekat kamar mandi](https://github.com/kacatemperedlaminated/daftar-harga/issues/5)
 
-* [railing](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon)
+* [railing balkon & tangga](https://github.com/kacatemperedlaminated/daftar-harga/issues/4)
 
-* [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kanopi-kaca-%7C-kanopi-atap-polycarbonate)
+* [kanopi & skyliht/top lighting](https://github.com/kacatemperedlaminated/daftar-harga/issues/3)
 
-* [kawat nyamuk](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kawat-nyamuk)
+* [kawat nyamuk](https://github.com/kacatemperedlaminated/daftar-harga/issues/8)
 
 
 ***

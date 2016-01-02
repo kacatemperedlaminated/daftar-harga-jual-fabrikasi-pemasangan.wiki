@@ -30,7 +30,7 @@ produk :+1: :
 
 * [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kanopi-kaca-%7C-kanopi-atap-polycarbonate)
 
-* kawat nyamuk
+* [kawat nyamuk](https://github.com/kacatemperedlaminated/daftar-harga/wiki/kawat-nyamuk)
 
 ***
 

@@ -16,6 +16,8 @@ Email: info@gee1decoration.com
 
 produk :+1: :
 
+* [material produk](https://github.com/kacatemperedlaminated/daftar-harga/wiki/aluminium-%7C-kaca-%7C-acrylic-%7C-pvc-panel-%7C-stainless-steel)
+
 * [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-%7C-partisi-kaca-frameless-%7C-partisi-kusen-aluminium)
 
 * [pintu](https://github.com/kacatemperedlaminated/daftar-harga/wiki/pintu-kaca-%7C-pintu-aluminium-%7C-pintu-lipat-%7C-pintu-geser-%7C-pintu-swing)

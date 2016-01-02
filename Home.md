@@ -1,3 +1,7 @@
+Dibawah ini adalah klasifikasi jenis material/bahan dasar yang kami gunakan untuk aplikasi sesuai dengan kategori produk custom yang akan di kerjakan.
+
+
+
 **Kaca Konstruksi**
 
 Ketika kita menyebut kaca, asumsi pengertian kita secara umum tertuju pada suatu benda yang keras, biasanya bening dan mudah pecah, dengan barbagai bentuk sesuai fungsi dan kegunaannya.
@@ -27,3 +31,45 @@ Struktur pelaksanaan lapangan sesuai dengan yang kami ungkapkan diatas, masih di
 Selain yang telah kami uraikan diatas, faktor lain yang mendukung dalam tampilan juga perlu diperhatikan, konfirmasi ini dibuat untuk dapat menentukan klasifikasi jenis, warna, maupun fariasi pengunaan kaca, penjelasan ini kami batasi agar dapat dengan sesegerah mungkin melayani kebutuhan pengguna berdasarkan ketebalan terdiri dari kaca 5mm, kaca 6mm, kaca 8mm, kaca 10mm, kaca 12mm, kaca tempered atau juga sering disebut kaca tempert yaitu kaca tempered 4mm, kaca tempered 5mm, kaca tempered 6mm, kaca tempered 8mm, kaca tempered 10mm, kaca tempered 12mm, kaca laminated juga biasa disebut kaca laminating atau kaca laminasi yaitu kaca laminated 5+3mm, kaca laminated 5+5mm, kaca laminated 6+5mm, kaca laminated 6+6mm, kaca laminated 8+6mm, kaca laminated 8+8mm, kaca laminated 10+8mm, kaca laminated 10+10mm, kaca laminated 12+12mm, menggunakan warna clear, tinted, mirror, stopsol, reflective, dark grey, ray ban, biasa sering digunakan istilah kaca bening, polos, ray ban, riben, cermin, kaca es, sandblast, dll... Selain itu juga dapat dilengkapi dengan menggunakan fariasi produk kaca film artistik.
 
 ![](https://cloud.githubusercontent.com/assets/16506426/12069897/7da0ad90-b084-11e5-89f0-65b180e6800d.jpg)
+
+Aluminium Konstruksi
+
+Kami juga membatasi uraian ini berdasarkan kebutuhan interior maupun exterior, lebih khususnya yang berkaitan untuk pembuatan partisi, pintu, jendela, kasa nyamuk dll...
+Merk yang terkait dengan aluminium
+Istilah-istilah yang akan kami gunakan selanjutnya sesuai panduan yang dikeluarkan oleh pabrik/perusahaan manufaktur antara lain ykk ap, superex, alexindo, alcomexindo, alfo citra abadi, hp aluminium extrusion, melalui distributor yang telah kami kenal.
+
+Spesifikasi aluminium
+
+Diatas telah kami kemukakan sesuai dengan pembagian kepentingan yang akan dicapai, lebih spesifik untuk membentuk rangkaian menjadi satu kesatuan yang sempurna, dapat diwujudkan dengan mengenali jenis-jenis profile/section dan warna/color aluminium yang akan digunakan antara lain section shop front 4", shop front 3", swing door, frameless door, handle, sliding door, sliding window, rolling door, casement window, pivot window, partition, show case, curtain wall, flat bars, square bars, round bars, hollow, engles, channels, store front, butt hinge door, floor hinge door, semi frameless door, sakura window, sakura sliding window, seri 70E, louvre, spandrel & ceiling, rolling shutter, folding gate, general, amplimesh, mesh section, color⇒ silver anodized (CA), black, brown, white, gloss, coated motif urat kayu atau biasa juga disebut powder coating.
+
+Istilah-istilah yang dikenal dalam pelaksanan teknis perakitan aluminium
+
+Untuk kepentingan produksi atau pabrikasi terkenal beberapa istilah yang umum digunakan antara lain kusen aluminium 3", kusen aluminium 4", kusen pintu, kusen jendela, kusen partisi, kusen sekat, kusen pembatas ruangan, kusen kamar, kusen rumah, aluminium cilver, aluminium coklat, aluminium dop, aluminium kilap, aluminium hitam, aluminium putih, aluminium coating urat kayu, aluminium powder coated, aluminium frame, aluminium composite panel, aluminium sheet, aluminium amplimesh, aluminium shop front.
+
+Aluminium Composite Panel
+
+Digunakan sebagai pelapis gedung, pertokoan, rumah sakit, pusat konvensi, bandara, hotel, serta elemen desain cover decoration interior & eksterior untuk partisi, pintu, kanopi, plafon¸ “curtain wall‚ ″gapura¸ “lis plang‚ “plang kanopi¸ dll...
+
+Membuat dudukan
+
+Sebelum proses covering dimulai terlebi dahulu dilakukan adalah membuat rangka dudukan sesuai dengan kebutuhan desain yang akan dibentuk, dapat dibuat dari besi, aluminium, maupun stanless.
+
+Memotong
+
+Agar dapat menyesuaikan bentuk pada modul ukuran, dilakukan proses cutting dengan cara mudah mengunakan gergaji piring, dianjurkan menggunakan jenis pisau keras seperti  piring gergaji yang digunakan untuk memotong aluminium atau kayu.
+
+Membentuk sudut
+
+Sangat penting untuk membuat proses groove tipe U dengan jarak 0.4-5mm pada permukaan.
+
+Bending
+
+Membuat lingkaran sebaiknya ditempatkan pada posisi yang berdiameter besar seperti column cover, list plang, flank kanopi, dinding atau partisi.
+
+Memasang braket
+
+Rivet dapat merealisasikan gabungan yang mudah ke satu arah.
+
+Cara mengunci
+
+Untuk penyesuaian bentuk, rumus 2d adalah yang terbaik menghitung dari celah serta jarak/space dari pusat rongga ke ujung pelat.

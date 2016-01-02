@@ -38,9 +38,11 @@ Ketika kita menyebut kaca, asumsi pengertian kita secara umum tertuju pada suatu
 
 **Aluminium Konstruksi**
 
-Kami juga membatasi uraian ini berdasarkan kebutuhan interior maupun exterior, lebih khususnya yang berkaitan untuk pembuatan partisi, pintu, jendela, kasa nyamuk dll...
-Merk yang terkait dengan aluminium
-Istilah-istilah yang akan kami gunakan selanjutnya sesuai panduan yang dikeluarkan oleh pabrik/perusahaan manufaktur antara lain ykk ap, superex, alexindo, alcomexindo, alfo citra abadi, hp aluminium extrusion, melalui distributor yang telah kami kenal.
+Kami juga membatasi uraian ini berdasarkan kebutuhan interior maupun exterior, lebih khususnya yang berkaitan untuk pembuatan [partisi](https://gist.github.com/kacatemperedlaminated/1d1d1f50eff044686d7c), [pintu](https://gist.github.com/kacatemperedlaminated/1fa0f712923af3b242ff), [jendela](https://gist.github.com/kacatemperedlaminated/dd1b9a25a538897ceade), [kasa nyamuk](https://gist.github.com/kacatemperedlaminated/8a4ac18c341d0777edfe) dll...
+
+* **Merk yang terkait dengan aluminium**
+
+> Istilah-istilah yang akan kami gunakan selanjutnya sesuai panduan yang dikeluarkan oleh pabrik/perusahaan manufaktur antara lain ykk ap, superex, alexindo, alcomexindo, alfo citra abadi, hp aluminium extrusion, melalui distributor yang telah kami kenal.
 
 ![](https://cloud.githubusercontent.com/assets/16506426/12072121/75cc0504-b103-11e5-8c43-d0ef3bb35a4b.jpg)
 
@@ -64,7 +66,7 @@ Istilah-istilah yang akan kami gunakan selanjutnya sesuai panduan yang dikeluark
 
 **Aluminium Composite Panel**
 
-Digunakan sebagai pelapis gedung, pertokoan, rumah sakit, pusat konvensi, bandara, hotel, serta elemen desain cover decoration interior & eksterior untuk partisi, pintu, kanopi, plafon¸ “curtain wall‚ ″gapura¸ “lis plang‚ “plang kanopi¸ dll...
+Digunakan sebagai pelapis gedung, pertokoan, rumah sakit, pusat konvensi, bandara, hotel, serta elemen desain [cover decoration interior & eksterior](https://github.com/kacatemperedlaminated/daftar-harga/wiki/aluminium-%7C-kaca-%7C-acrylic-%7C-pvc-panel-%7C-stainless-steel) untuk partisi, pintu, kanopi, plafon¸ “curtain wall‚ ″gapura¸ “lis plang‚ “plang kanopi¸ dll...
 
 ![](https://cloud.githubusercontent.com/assets/16506426/12073673/c23f00a8-b15d-11e5-9717-a50c5a9ecc81.JPG)![](https://cloud.githubusercontent.com/assets/16506426/12073669/a699df80-b15d-11e5-89d6-a75af587f6b4.jpg)
 

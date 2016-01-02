@@ -1,7 +1,5 @@
 Partisi berfungsi sebagai pembatas dapat juga disebut sebagai dinding atau penyekat ruangan/kamar.
 
-![](https://cloud.githubusercontent.com/assets/16506426/12074834/1bc094c2-b19d-11e5-84f5-89a64544670f.jpg)
-
 ***
 Pembuatan partisi dapat disesuaikan dengan kebutuhan berdasarkan desain maupun spesifikasi bahan baku yang digunakan.
 

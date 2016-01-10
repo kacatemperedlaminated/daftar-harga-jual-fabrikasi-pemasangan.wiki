@@ -8,7 +8,7 @@ Untuk pencapaian yang dimaksud tersebut diatas, kami berusaha mengsinkronkan yan
 
 ***
 
-Selain berfungsi untuk ventilasi udara dan cahaya, jendela juga dapat melengkapi keindahan struktur sebuah bangunan, serta berfungsi sebagai monitor pada area tertentu.
+Selain berfungsi untuk [ventilasi udara dan cahaya](https://github.com/kacatemperedlaminated/daftar-harga-jual-pabrikasi-pemasangan/issues/7), jendela juga dapat melengkapi keindahan struktur sebuah bangunan, serta berfungsi sebagai monitor pada area tertentu.
 
 ![](https://cloud.githubusercontent.com/assets/16506426/12072174/90b6db12-b105-11e5-9477-94169c7e53b5.JPG)![](https://cloud.githubusercontent.com/assets/16506426/12072170/90a4668a-b105-11e5-8326-2ef3642104fb.jpg)
 

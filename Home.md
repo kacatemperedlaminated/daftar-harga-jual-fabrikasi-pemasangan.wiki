@@ -1,28 +1,12 @@
-Dibawah ini adalah klasifikasi jenis material/bahan dasar yang kami gunakan untuk aplikasi sesuai dengan kategori produk custom yang akan di kerjakan.
+Klasifikasi [jenis material/bahan](https://gist.github.com/kacatemperedlaminated/55b6926bd7f4fb5fa8aa) dasar yang kami gunakan untuk aplikasi sesuai dengan kategori produk custom yang akan di kerjakan antara lain :
 
-![](https://cloud.githubusercontent.com/assets/16506426/12072209/b6777f18-b106-11e5-9357-70384ab8023d.jpg)
-
-***
-
-**Kaca Konstruksi**
+* **Kaca Konstruksi**
 
 Ketika kita menyebut kaca, asumsi pengertian kita secara umum tertuju pada suatu benda yang keras, biasanya bening dan mudah pecah, dengan barbagai bentuk sesuai fungsi dan kegunaannya.
 
-![](https://cloud.githubusercontent.com/assets/16506426/12070093/3731852a-b091-11e5-8a47-26026fa50662.jpg)![](https://cloud.githubusercontent.com/assets/16506426/12069848/0d9f38b8-b084-11e5-9e12-c6a9b28ad080.JPG)
+Kami menjelaskan bahan dasar pabrikasi kaca secara garis besar berada pada posisi yang berkaitan dengan penggunan [kaca konstruksi & teknik sipil](https://gist.github.com/kacatemperedlaminated/517299a53f26249b6e27) untuk kebutuhan interior (in door) maupun exterior (out door) khususnya untuk pembuatan [pintu](https://github.com/kacatemperedlaminated/daftar-harga/wiki/pintu-kaca-|-pintu-aluminium-|-pintu-lipat-|-pintu-geser-|-pintu-swing), [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon), [railing](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon), [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-|-partisi-kaca-frameless-|-partisi-kusen-aluminium), [shower screen](https://github.com/kacatemperedlaminated/daftar-harga/wiki/shower-screen-|-cubicale-toilet) dll...‚ lebih khusus untuk bahan baku pabrik pembuatan kaca berada di tingkat produsen (perusahaan manufaktur) yang sudah dikenal, kami tidak menjelaskan secara rinci, hal ini berkaitan dengan beberapa nama perusahaan yang berada di Indonesia, sementara kami hanya mengetahui dari produk kaca lembaran yang telah kami guakan antara lain dari asahimas, mulia glass, tensindo glass, melalui distributor yang terkait.
 
-***
-
-* **Pembuatan kaca**
-
-> Kami menjelaskan bahan dasar pabrikasi kaca secara garis besar berada pada posisi yang berkaitan dengan penggunan kaca konstruksi/teknik sipil untuk kebutuhan interior (in door) maupun exterior (out door) khususnya untuk pembuatan [pintu](https://github.com/kacatemperedlaminated/daftar-harga/wiki/pintu-kaca-|-pintu-aluminium-|-pintu-lipat-|-pintu-geser-|-pintu-swing), [kanopi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon), [railing](https://github.com/kacatemperedlaminated/daftar-harga/wiki/railing-kaca-%7C-railing-stainless-%7C-railing-tangga-%7C-railing-balkon), [partisi](https://github.com/kacatemperedlaminated/daftar-harga/wiki/partisi-kaca-tempered-|-partisi-kaca-frameless-|-partisi-kusen-aluminium), [shower screen](https://github.com/kacatemperedlaminated/daftar-harga/wiki/shower-screen-|-cubicale-toilet) dll...‚ lebih khusus untuk bahan baku pabrik pembuatan kaca berada di tingkat produsen (perusahaan manufaktur) yang sudah dikenal, kami tidak menjelaskan secara rinci, hal ini berkaitan dengan beberapa nama perusahaan yang berada di Indonesia, sementara kami hanya mengetahui dari produk kaca lembaran yang telah kami guakan antara lain dari asahimas, mulia glass, tensindo glass, melalui distributor yang terkait.
-
-![](https://cloud.githubusercontent.com/assets/16506426/12070097/707b7476-b091-11e5-8f87-9beb8abb4319.jpg)![](https://cloud.githubusercontent.com/assets/16506426/12070092/1b4addac-b091-11e5-8564-7df7050e1d9d.jpg)
-
-***
-
-* **Jenis kaca**
-
-> Struktur pelaksanaan lapangan sesuai dengan yang kami ungkapkan diatas, masih diperlukan pengelompokan untuk membentuk pola, sehingga dapat menghasilkan nilai arsitektur yang baik dan tepat sesuai dengan keinginan pengguna, dapat diwujudkan dengan memanfaatkan perusahaan jasa yang terkait dengan kaca tempered, laminated glass/kaca laminating, tempered glass/kaca temper, bending glass/kaca lengkung, digital printing, painted glass, sandblast, gosok mesin, bevel, bor, coak dll...
+Struktur pelaksanaan lapangan sesuai dengan yang kami ungkapkan diatas, masih diperlukan pengelompokan untuk membentuk pola, sehingga dapat menghasilkan nilai arsitektur yang baik dan tepat sesuai dengan keinginan pengguna, dapat diwujudkan dengan memanfaatkan perusahaan jasa yang terkait dengan kaca tempered, laminated glass/kaca laminating, tempered glass/kaca temper, bending glass/kaca lengkung, digital printing, painted glass, sandblast, gosok mesin, bevel, bor, coak dll...
 
 ![](https://cloud.githubusercontent.com/assets/16506426/12069920/0b9c1e12-b086-11e5-81f9-e6e423bebb9e.jpg)![](https://cloud.githubusercontent.com/assets/16506426/12070096/578091c2-b091-11e5-9243-0738737077cb.jpg)
 

@@ -35,4 +35,12 @@ produk :+1:  :
 
 [material produk](https://github.com/kacatemperedlaminated/daftar-harga/wiki/aluminium-%7C-kaca-%7C-acrylic-%7C-pvc-panel-%7C-stainless-steel) :100:  :
 
-kusen aluminium 3”, kusen aluminium 4”, kusen pintu, kusen jendela, kusen partisi, kusen sekat, kusen pembatas ruangan, kusen kamar, kusen rumah, aluminium cilver, aluminium coklat, aluminium dop, aluminium kilap, aluminium hitam, aluminium putih, aluminium coating urat kayu, aluminium powder coated, aluminium frame, aluminium sheet, aluminium shop front, aluminium amplimesh, aluminium composite panel, stainless steel, acrylic, pvc panel, kaca film artistik, kaca tempered, kaca laminated, kaca bending/lengkung, kaca clear/polos/bening, kaca mirror/cermin, kaca dark grey/riben, kaca es, kaca sandblast, kaca tinted, kaca  stopsol, kaca reflective, kaca 5mm, kaca 6mm, kaca 8mm, kaca 10mm, kaca 12mm, kaca 5+5mm, kaca 6+5mm, kaca 6+6mm, kaca 8+6mm, kaca 8+8mm, kaca 10+8mm, kaca 10+10mm, kaca 12+12mm
+* **[aluminium](https://gist.github.com/kacatemperedlaminated/fec2cdd770e41c006d67)**
+
+* **[kaca](https://gist.github.com/kacatemperedlaminated/517299a53f26249b6e27)**
+
+acrylic
+
+stainless steel
+
+pvc panel

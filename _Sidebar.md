@@ -1,4 +1,4 @@
-aplikasi teknik kontruksi interior & eksterior cover decoration
+interior & eksterior cover decoration
 
 ***
 

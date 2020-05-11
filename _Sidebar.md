@@ -2,6 +2,6 @@ interior & eksterior cover decoration
 
 ***
 
-Gee One Decoration :1234: 
+Gee One Decoration ;
 * 081281140189
 * 087878535337
